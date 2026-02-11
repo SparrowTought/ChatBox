@@ -1,0 +1,31 @@
+2026-02-09 21:22:19,099 - INFO - Converting audio to WAV format...
+2026-02-09 21:22:19,103 - ERROR - Failed to read audio data: [WinError 2] 系统找不到指定的文件。
+2026-02-09 21:22:19,106 - ERROR - Error in ASR execution: [WinError 2] 系统找不到指定的文件。
+2026-02-09 21:22:19,106 - ERROR - ASR processing failed: [WinError 2] 系统找不到指定的文件。
+2026-02-09 21:22:40,484 - ERROR - Failed to read audio data: [Errno 2] No such file or directory: '录音.m4a'
+2026-02-09 21:22:40,485 - ERROR - Error in ASR execution: [Errno 2] No such file or directory: '录音.m4a'
+2026-02-09 21:22:40,485 - ERROR - ASR processing failed: [Errno 2] No such file or directory: '录音.m4a'
+2026-02-09 21:22:47,759 - ERROR - Failed to read audio data: [Errno 2] No such file or directory: '录音'
+2026-02-09 21:22:47,759 - ERROR - Error in ASR execution: [Errno 2] No such file or directory: '录音'
+2026-02-09 21:22:47,759 - ERROR - ASR processing failed: [Errno 2] No such file or directory: '录音'
+2026-02-09 21:23:09,068 - ERROR - Failed to read audio data: [Errno 2] No such file or directory: '123'
+2026-02-09 21:23:09,068 - ERROR - Error in ASR execution: [Errno 2] No such file or directory: '123'
+2026-02-09 21:23:09,068 - ERROR - ASR processing failed: [Errno 2] No such file or directory: '123'
+2026-02-09 21:23:12,889 - ERROR - Failed to read audio data: [Errno 2] No such file or directory: '123.mp4'
+2026-02-09 21:23:12,890 - ERROR - Error in ASR execution: [Errno 2] No such file or directory: '123.mp4'
+2026-02-09 21:23:12,890 - ERROR - ASR processing failed: [Errno 2] No such file or directory: '123.mp4'
+2026-02-09 21:23:25,115 - INFO - Converting audio to WAV format...
+2026-02-09 21:23:25,119 - ERROR - Failed to read audio data: [WinError 2] 系统找不到指定的文件。
+2026-02-09 21:23:25,119 - ERROR - Error in ASR execution: [WinError 2] 系统找不到指定的文件。
+2026-02-09 21:23:25,119 - ERROR - ASR processing failed: [WinError 2] 系统找不到指定的文件。
+2026-02-09 21:23:37,985 - ERROR - Failed to read audio data: [Errno 2] No such file or directory: '\\test_py_work\\123.mp4'
+2026-02-09 21:23:37,986 - ERROR - Error in ASR execution: [Errno 2] No such file or directory: '\\test_py_work\\123.mp4'
+2026-02-09 21:23:37,986 - ERROR - ASR processing failed: [Errno 2] No such file or directory: '\\test_py_work\\123.mp4'
+2026-02-09 21:23:42,652 - INFO - Converting audio to WAV format...
+2026-02-09 21:23:42,656 - ERROR - Failed to read audio data: [WinError 2] 系统找不到指定的文件。
+2026-02-09 21:23:42,656 - ERROR - Error in ASR execution: [WinError 2] 系统找不到指定的文件。
+2026-02-09 21:23:42,656 - ERROR - ASR processing failed: [WinError 2] 系统找不到指定的文件。
+2026-02-09 21:24:11,006 - INFO - Converting audio to WAV format...
+2026-02-09 21:24:11,010 - ERROR - Failed to read audio data: [WinError 2] 系统找不到指定的文件。
+2026-02-09 21:24:11,010 - ERROR - Error in ASR execution: [WinError 2] 系统找不到指定的文件。
+2026-02-09 21:24:11,010 - ERROR - ASR processing failed: [WinError 2] 系统找不到指定的文件。
